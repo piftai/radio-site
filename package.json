@@ -1,0 +1,20 @@
+{
+  "name": "student-radio",
+  "version": "1.0.0",
+  "description": "Радиостанция для студентов с лайфхаками и советами",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "radio",
+    "students",
+    "podcast",
+    "university"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

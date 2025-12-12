@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Radio - Радио для студентов</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50 backdrop-blur-md bg-opacity-90">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                </div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#episodes">Эпизоды</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl font-bold gradient-text">🎓 Student Radio</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#episodes" class="nav-link">Эпизоды</a></li>
+                <li><a href="#about" class="nav-link">О нас</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <button class="btn btn-primary btn-sm" id="playBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+                Слушать LIVE
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500">
+        <div class="hero-overlay bg-opacity-60"></div>
+        <div class="hero-content text-center text-neutral-content">
+            <div class="max-w-4xl">
+                <h1 class="mb-5 text-6xl md:text-8xl font-black animate-pulse-text">
+                    🎧 STUDENT RADIO 🎧
+                </h1>
+                <p class="mb-5 text-2xl md:text-3xl font-bold">
+                    Твоя радиостанция для студенческих лайфхаков! 💡
+                </p>
+                <p class="mb-8 text-lg md:text-xl">
+                    Узнай как списывать, готовиться к диплому, делать крутые презентации<br>
+                    и использовать лучшие приложения для учебы!
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#episodes" class="btn btn-lg btn-secondary glass">🎙️ Слушать эпизоды</a>
+                    <a href="#contact" class="btn btn-lg btn-accent glass">📧 Стать спикером</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Что мы обсуждаем? 🚀</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card bg-gradient-to-br from-blue-400 to-purple-500 text-white shadow-xl hover:scale-105 transition-transform">
+                    <div class="card-body">
+                        <h3 class="card-title text-3xl mb-2">📝</h3>
+                        <h3 class="card-title">Конспекты и заметки</h3>
+                        <p>Лучшие приложения для ведения конспектов и организации учебы</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-pink-400 to-red-500 text-white shadow-xl hover:scale-105 transition-transform">
+                    <div class="card-body">
+                        <h3 class="card-title text-3xl mb-2">📊</h3>
+                        <h3 class="card-title">Презентации</h3>
+                        <p>Где и как делать крутые презентации для защиты</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-yellow-400 to-orange-500 text-white shadow-xl hover:scale-105 transition-transform">
+                    <div class="card-body">
+                        <h3 class="card-title text-3xl mb-2">🎓</h3>
+                        <h3 class="card-title">Диплом и экзамены</h3>
+                        <p>Секреты подготовки к диплому и сдачи экзаменов</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-green-400 to-teal-500 text-white shadow-xl hover:scale-105 transition-transform">
+                    <div class="card-body">
+                        <h3 class="card-title text-3xl mb-2">💡</h3>
+                        <h3 class="card-title">Студенческие лайфхаки</h3>
+                        <p>Проверенные способы облегчить студенческую жизнь</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section id="episodes" class="py-20 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Последние эпизоды 🎙️</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Episode 1 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-purple-400 to-pink-500 rounded-lg flex items-center justify-center text-6xl">
+                            🎧
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Как списывать на экзамене</h2>
+                        <p>Студент-отличник делится проверенными методами подготовки шпаргалок и их использования</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Episode 2 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-lg flex items-center justify-center text-6xl">
+                            📱
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Топ-10 приложений для учебы</h2>
+                        <p>Обзор лучших мобильных и десктопных приложений для студентов</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Episode 3 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-lg flex items-center justify-center text-6xl">
+                            📊
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Где делать презентации бесплатно</h2>
+                        <p>Обзор платформ для создания презентаций: Canva, Prezi, Google Slides и другие</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Episode 4 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-green-400 to-emerald-500 rounded-lg flex items-center justify-center text-6xl">
+                            🎓
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Как готовиться к диплому</h2>
+                        <p>Пошаговый план подготовки дипломной работы от выбора темы до защиты</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Episode 5 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-pink-400 to-rose-500 rounded-lg flex items-center justify-center text-6xl">
+                            📝
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Системы ведения конспектов</h2>
+                        <p>Cornell, Mind Mapping, Zettelkasten - какая система подходит именно тебе?</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Episode 6 -->
+                <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-shadow">
+                    <figure class="px-6 pt-6">
+                        <div class="w-full h-48 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-lg flex items-center justify-center text-6xl">
+                            ⏰
+                        </div>
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Тайм-менеджмент для студентов</h2>
+                        <p>Как успевать учиться, работать и отдыхать без выгорания</p>
+                        <div class="card-actions justify-end mt-4">
+                            <button class="btn btn-primary btn-sm">▶️ Слушать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">О нас 👋</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="card bg-white bg-opacity-20 backdrop-blur-md shadow-xl">
+                    <div class="card-body">
+                        <p class="text-lg mb-4">
+                            <strong>Student Radio</strong> - это радиостанция созданная студентами для студентов! 🎓
+                        </p>
+                        <p class="text-lg mb-4">
+                            Мы приглашаем студентов-спикеров, которые делятся своими лайфхаками, опытом и секретами успешной учебы.
+                        </p>
+                        <p class="text-lg mb-4">
+                            На нашем радио ты узнаешь:
+                        </p>
+                        <ul class="list-disc list-inside text-lg space-y-2 mb-4">
+                            <li>Как эффективно готовиться к экзаменам и диплому</li>
+                            <li>Какие приложения и сервисы помогут в учебе</li>
+                            <li>Где делать презентации и оформлять работы</li>
+                            <li>Секреты тайм-менеджмента и продуктивности</li>
+                            <li>И многое другое от реальных студентов!</li>
+                        </ul>
+                        <p class="text-lg">
+                            Присоединяйся к нашему сообществу и делись своими знаниями! 🚀
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section class="py-20 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4 gradient-text">Создательницы радиостанции ✨</h2>
+            <p class="text-center text-xl mb-12 text-base-content/70">Две студентки 4 курса, эксперты по студенческим делам</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- София -->
+                <div class="card bg-gradient-to-br from-purple-400 via-pink-400 to-rose-400 text-white shadow-2xl hover:scale-105 transition-transform">
+                    <div class="card-body items-center text-center">
+                        <div class="avatar mb-4">
+                            <div class="w-32 rounded-full ring ring-white ring-offset-2 ring-offset-purple-400">
+                                <div class="w-full h-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-5xl">
+                                    👩‍🎓
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="card-title text-2xl mb-2">Борисова София</h3>
+                        <p class="text-lg font-semibold mb-2">Студентка 4 курса</p>
+                        <p class="text-base opacity-90">Эксперт по студенческим делам</p>
+                        <div class="badge badge-secondary badge-lg mt-2">Основательница</div>
+                    </div>
+                </div>
+
+                <!-- Ксения -->
+                <div class="card bg-gradient-to-br from-blue-400 via-cyan-400 to-teal-400 text-white shadow-2xl hover:scale-105 transition-transform">
+                    <div class="card-body items-center text-center">
+                        <div class="avatar mb-4">
+                            <div class="w-32 rounded-full ring ring-white ring-offset-2 ring-offset-blue-400">
+                                <div class="w-full h-full bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-5xl">
+                                    👩‍🎓
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="card-title text-2xl mb-2">Снеговая Ксения</h3>
+                        <p class="text-lg font-semibold mb-2">Студентка 4 курса</p>
+                        <p class="text-base opacity-90">Эксперт по студенческим делам</p>
+                        <div class="badge badge-secondary badge-lg mt-2">Основательница</div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <p class="text-lg text-base-content/70 max-w-2xl mx-auto">
+                    София и Ксения создали Student Radio, чтобы делиться проверенными лайфхаками и помогать студентам успешно справляться с учебными задачами! 💪
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Стать спикером 📧</h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="card bg-base-100 shadow-xl">
+                    <div class="card-body">
+                        <p class="text-center mb-6 text-lg">
+                            Хочешь поделиться своими лайфхаками? Стань спикером на Student Radio! 🎙️
+                        </p>
+                        <form class="space-y-4">
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-bold">Имя</span>
+                                </label>
+                                <input type="text" placeholder="Твое имя" class="input input-bordered input-primary" required />
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-bold">Email</span>
+                                </label>
+                                <input type="email" placeholder="email@example.com" class="input input-bordered input-primary" required />
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-bold">Университет</span>
+                                </label>
+                                <input type="text" placeholder="Название университета" class="input input-bordered input-primary" required />
+                            </div>
+                            <div class="form-control">
+                                <label class="label">
+                                    <span class="label-text font-bold">Тема выступления</span>
+                                </label>
+                                <textarea class="textarea textarea-bordered textarea-primary" placeholder="О чем ты хочешь рассказать?" rows="4" required></textarea>
+                            </div>
+                            <div class="form-control mt-6">
+                                <button type="submit" class="btn btn-primary btn-lg">Отправить заявку 🚀</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-base-300 text-base-content">
+        <div>
+            <h3 class="text-2xl font-bold gradient-text">🎓 Student Radio</h3>
+            <p class="text-lg">Радио для студентов, созданное студентами</p>
+        </div>
+        <div>
+            <div class="grid grid-flow-col gap-4">
+                <a class="text-3xl hover:scale-125 transition-transform">📱</a>
+                <a class="text-3xl hover:scale-125 transition-transform">📧</a>
+                <a class="text-3xl hover:scale-125 transition-transform">💬</a>
+                <a class="text-3xl hover:scale-125 transition-transform">🎵</a>
+            </div>
+        </div>
+        <div>
+            <p>© 2024 Student Radio. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Audio Player Modal -->
+    <dialog id="audioModal" class="modal">
+        <div class="modal-box bg-gradient-to-br from-purple-500 to-pink-500 text-white">
+            <h3 class="font-bold text-2xl mb-4">🎧 Слушаем Student Radio</h3>
+            <div class="flex flex-col items-center gap-4">
+                <div class="text-6xl animate-spin-slow">🎵</div>
+                <p class="text-lg">Сейчас играет: Student Radio Live</p>
+                <audio id="audioPlayer" controls class="w-full">
+                    <source src="https://stream.example.com/radio.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио элемент.
+                </audio>
+            </div>
+            <div class="modal-action">
+                <form method="dialog">
+                    <button class="btn btn-secondary">Закрыть</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
